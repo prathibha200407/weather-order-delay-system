@@ -1,0 +1,16 @@
+AI LOG
+
+Prompt 1 (Parallel Fetching):
+Write a Python script using asyncio and aiohttp to fetch weather data for multiple cities concurrently using asyncio.gather.
+
+Prompt 2 (Error Handling):
+How can I handle API errors in asyncio so that if one request fails, the rest of the program continues execution without crashing?
+
+Prompt 3 (Business Logic):
+Write logic in Python to update order status to 'Delayed' if weather condition is Rain, Snow, or Extreme.
+
+Prompt 4 (AI Apology Message):
+Create a Python function that generates a personalized apology message for delayed deliveries based on customer name, city, and weather condition.
+
+Prompt 5 (Security):
+How to securely store and access API keys in Python using a .env file?
